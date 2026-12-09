@@ -30,7 +30,6 @@
 
 .cara {
   position: relative;
-  counter-increment: cara;
   --angulo-brillo: 0deg;
   display: flex;
   flex-direction: column;
@@ -59,23 +58,6 @@
 
   > :last-child {
     margin-block-end: auto;
-  }
-
-  /* Número fantasma de la cara */
-  &::before {
-    content: counter(cara, decimal-leading-zero);
-    position: absolute;
-    right: var(--esp-5);
-    bottom: 0;
-    z-index: -1;
-    font-family: var(--fuente-titulo);
-    font-size: clamp(6rem, 16vh, 11rem);
-    font-weight: 700;
-    line-height: 1;
-    color: transparent;
-    -webkit-text-stroke: 1px color-mix(in oklab, var(--acento) 45%, transparent);
-    opacity: 0.55;
-    pointer-events: none;
   }
 
   /* Borde con resplandor viajante: máscara de 2px sobre el borde interior.
@@ -119,10 +101,12 @@
 
 .cara--1 {
   --acento: var(--acento-1);
+  padding: clamp(var(--esp-3), 2.5vw, var(--esp-5));
 }
 
 .cara--2 {
   --acento: var(--acento-2);
+  padding: clamp(var(--esp-3), 2.5vw, var(--esp-5));
 }
 
 .cara--3 {
@@ -200,10 +184,21 @@
     margin: 0;
     backface-visibility: hidden;
     transition: box-shadow var(--dur) var(--suave);
-    /* Si el contenido no cabe (pantallas pequeñas), la cara hace scroll
-       y encadena con el de la página para seguir girando */
-    overflow-x: hidden;
-    overflow-y: auto;
+    /* SIN overflow en la propia cara: un overflow distinto de visible la
+       aplana dentro del prisma 3D y Chrome deja de hit-testear su contenido
+       (nada dentro de la cara sería clicable). El scroll, si el contenido no
+       cabe, vive en el interior (.cara__cuerpo). */
+    overflow: visible;
+
+    .cara__cuerpo {
+      overflow-y: auto;
+    }
+
+    /* La fila queda acotada al alto de la cara para que el cuerpo pueda
+       hacer scroll en vez de desbordar la rejilla. */
+    &.cara--media {
+      grid-template-rows: minmax(0, 1fr);
+    }
 
     /* Fade-in: el contenido de la cara entra al girar a su frontal.
        Solo en modo 3D: sin JS (o con reduced-motion) todo es visible. */
@@ -299,12 +294,6 @@ html.js {
   grid-row: 1;
 }
 
-/* El número fantasma se libra de la columna de imagen */
-.cara--media:not(.cara--media-izq)::before {
-  right: auto;
-  left: var(--esp-5);
-}
-
 /* El centrado por márgenes automáticos se traslada al cuerpo:
    la imagen debe estirarse al 100% de la fila. */
 .cara--media > :first-child,
@@ -387,22 +376,18 @@ html.js {
   }
 }
 
+/* Sobre-mí: un solo texto (el panel lateral ya no existe). La rejilla de
+   dos columnas dejaba media cara vacía y forzaba líneas más largas. */
 .sobre {
   display: grid;
-  gap: var(--esp-5);
-  align-items: start;
-
-  @media (min-width: 52rem) {
-    grid-template-columns: 1.2fr 1fr;
-    gap: var(--esp-5); /* esp-7 (6rem) partía la cara en dos */
-  }
+  gap: var(--esp-3);
 }
 
 .sobre__texto {
   display: grid;
-  gap: var(--esp-4);
+  gap: var(--esp-3);
   color: var(--tinta-suave);
-  max-width: 52ch;
+  max-width: 62ch;
 }
 
 .sobre__datos {
@@ -538,11 +523,38 @@ html.js {
   grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
 }
 
+/* --- Cinta de proyectos (solo con JS): fila horizontal que avanza de 1 en 1.
+   Sin JS (o con movimiento reducido) se mantiene la rejilla multi-fila. --- */
+.js .rejilla {
+  display: flex;
+  grid-template-columns: none;
+  overflow-x: auto;
+  /* Nunca se comprime: con overflow != visible su altura mínima es 0 en el
+     flex column de la cara y las cards se recortarían por abajo. */
+  flex: none;
+}
+
+.js .rejilla > .tarjeta {
+  flex: 0 0 clamp(14rem, 24vw, 20rem);
+}
+
+/* Con la animación activa no hay scroll manual: la cinta manda */
+.js .rejilla.avanzando {
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js .rejilla {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  }
+}
+
 .tarjeta {
   display: grid;
   gap: var(--esp-2);
   align-content: start;
-  padding: var(--esp-4);
+  padding: var(--esp-3);
   background: rgb(255 255 255 / 5%);
   border: 1px solid var(--borde);
   border-radius: var(--esp-5);
@@ -577,7 +589,7 @@ html.js {
 .tarjeta__acciones {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--esp-2) var(--esp-4);
+  gap: var(--esp-1) var(--esp-3);
 }
 
 .tarjeta__enlace {

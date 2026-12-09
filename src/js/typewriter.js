@@ -51,7 +51,11 @@ export function initTypewriter() {
   porCara = SECCIONES.map((id) => {
     const cara = document.getElementById(id);
     if (!cara) return [];
-    const parrafos = [...cara.querySelectorAll(".lead, .sobre__texto p")];
+    // Los párrafos con <strong> (pasos, subtítulos) no se fragmentan:
+    // preparar() los dejaría en texto plano y se perdería el énfasis.
+    const parrafos = [...cara.querySelectorAll(".lead, .sobre__texto p")].filter(
+      (parr) => !parr.querySelector("strong"),
+    );
     parrafos.forEach(preparar);
     return parrafos;
   });

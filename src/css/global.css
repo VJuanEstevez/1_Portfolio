@@ -224,6 +224,7 @@ main:focus,
   position: relative;
   display: inline-flex;
   align-items: center;
+  gap: 0.5em;
   min-height: 2.75rem; /* 44px — WCAG 2.5.8 */
   padding: var(--esp-2) var(--esp-3);
   font-size: clamp(var(--texto-xs), 2.5vw, var(--texto-base));
@@ -394,6 +395,27 @@ main {
   color: var(--tinta-suave);
 }
 
+.subtitulo {
+  font-family: var(--fuente-titulo);
+  font-size: var(--texto-sm);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--acento, var(--acento-2));
+  margin-top: var(--esp-2);
+}
+
+.estudios p {
+  font-size: var(--texto-sm);
+  color: var(--tinta-suave);
+  line-height: 1.4;
+}
+
+.estudios strong {
+  color: var(--tinta);
+  font-weight: 600;
+}
+
 /* --- Typewriter: reveal carácter a carácter (solo con JS) ---
    Los spans los crea typewriter.js y ocupan su sitio desde el inicio,
    así que el párrafo no cambia de tamaño (sin salto de layout). */
@@ -415,14 +437,69 @@ main {
   gap: var(--esp-4);
 }
 
+/* Inicio: más compacto para evitar scroll interno en la cara */
+#inicio .lead {
+  max-width: 100%;
+}
+
+#inicio .cara__cuerpo {
+  gap: var(--esp-2);
+}
+
+#inicio .acciones {
+  gap: var(--esp-2);
+}
+
+#inicio .pildoras {
+  gap: var(--esp-1);
+}
+
+/* Proyectos: la cinta + 3 acciones por card no caben con gaps amplios */
+#proyectos .cara__cuerpo {
+  gap: var(--esp-2);
+}
+
+#inicio .pildora {
+  padding: 0.25rem 0.6rem;
+  font-size: var(--texto-xs);
+  white-space: nowrap;
+}
+
+.pildoras {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: var(--esp-1);
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.pildora {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.6rem;
+  font-family: var(--fuente-titulo);
+  font-size: var(--texto-xs);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: var(--tinta);
+  background: rgb(255 255 255 / 4%);
+  border: 1px solid color-mix(in oklab, var(--acento, var(--acento-1)) 35%, var(--borde));
+  border-radius: 999px;
+}
+
 .boton {
   display: inline-flex;
   align-items: center;
   gap: 0.6em;
   min-height: 2.75rem;
-  padding: var(--esp-3) var(--esp-5);
+  padding: calc(var(--esp-3) * 0.75) calc(var(--esp-5) * 0.75);
   font-family: var(--fuente-titulo);
-  font-size: var(--texto-sm);
+  font-size: calc(var(--texto-sm) * 1.25);
   font-weight: 600;
   color: var(--tinta);
   text-decoration: none;
@@ -468,6 +545,70 @@ main {
     transform: translateY(0.35rem);
     opacity: 1;
   }
+}
+
+/* --- Modal de case study --- */
+.caso {
+  width: min(90vw, 36rem);
+  max-height: 80vh;
+  margin: auto;
+  padding: var(--esp-5);
+  border: 1px solid var(--borde);
+  border-radius: var(--esp-3);
+  background: var(--superficie);
+  color: var(--tinta);
+  overflow-y: auto;
+
+  &::backdrop {
+    background: rgb(0 0 0 / 60%);
+    backdrop-filter: blur(4px);
+  }
+}
+
+.tarjeta__caso {
+  border: 1px solid color-mix(in oklab, var(--acento, var(--acento-3)) 40%, var(--borde));
+  border-radius: 999px;
+  padding-inline: var(--esp-3);
+  cursor: pointer;
+}
+
+.caso__cerrar {
+  position: absolute;
+  top: var(--esp-2);
+  right: var(--esp-2);
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  border: 1px solid var(--borde);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--tinta);
+  cursor: pointer;
+}
+
+.caso__contenido h2 {
+  margin: 0 0 var(--esp-3);
+  font-family: var(--fuente-titulo);
+  font-size: var(--texto-lg);
+}
+
+.caso__bloque {
+  margin-bottom: var(--esp-3);
+}
+
+.caso__bloque h3 {
+  margin: 0 0 var(--esp-1);
+  font-family: var(--fuente-titulo);
+  font-size: var(--texto-sm);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--acento, var(--acento-3));
+}
+
+.caso__bloque p {
+  margin: 0;
+  color: var(--tinta-suave);
+  font-size: var(--texto-md);
 }
 
 /* --- Pie --- */

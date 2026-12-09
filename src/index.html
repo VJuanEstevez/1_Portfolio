@@ -5,10 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Portafolio de Juan Estevez, desarrollador frontend: proyectos, sobre mí y contacto."
+      content="Portfolio de Juan Estévez, desarrollador web junior especializado en JavaScript, Angular, PHP, accesibilidad y desarrollo frontend."
     />
     <meta name="theme-color" content="#0b0b12" />
-    <title>Juan Estevez — Desarrollador Frontend</title>
+    <title>Juan Estévez | Desarrollador Web Junior | Angular · JavaScript · PHP</title>
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -104,6 +105,52 @@
       >
         <path d="m6 6 12 12M18 6 6 18" />
       </symbol>
+      <symbol
+        id="i-inicio"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.75"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path d="M3 11.5 12 4l9 7.5M5 10v9h14v-9" />
+      </symbol>
+      <symbol
+        id="i-sobre-mi"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.75"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <circle cx="12" cy="8" r="4" />
+        <path d="M4 20a8 8 0 0 1 16 0" />
+      </symbol>
+      <symbol
+        id="i-proyectos"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.75"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <rect x="3" y="4" width="18" height="14" rx="2" />
+        <path d="M3 9h18" />
+      </symbol>
+      <symbol
+        id="i-descargar"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.75"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path d="M12 4v11M7 10l5 5 5-5M5 20h14" />
+      </symbol>
     </svg>
 
     <header class="cabecera">
@@ -119,10 +166,38 @@
         </summary>
         <nav class="menu">
           <ul class="menu__lista">
-            <li><a class="menu__enlace menu__enlace--1" href="#inicio">Inicio</a></li>
-            <li><a class="menu__enlace menu__enlace--2" href="#sobre-mi">Sobre mí</a></li>
-            <li><a class="menu__enlace menu__enlace--3" href="#proyectos">Proyectos</a></li>
-            <li><a class="menu__enlace menu__enlace--4" href="#contacto">Contacto</a></li>
+            <li>
+              <a class="menu__enlace menu__enlace--1" href="#inicio">
+                <svg class="icono">
+                  <use href="#i-inicio"></use>
+                </svg>
+                Inicio
+              </a>
+            </li>
+            <li>
+              <a class="menu__enlace menu__enlace--2" href="#sobre-mi">
+                <svg class="icono">
+                  <use href="#i-sobre-mi"></use>
+                </svg>
+                Sobre mí
+              </a>
+            </li>
+            <li>
+              <a class="menu__enlace menu__enlace--3" href="#proyectos">
+                <svg class="icono">
+                  <use href="#i-proyectos"></use>
+                </svg>
+                Proyectos
+              </a>
+            </li>
+            <li>
+              <a class="menu__enlace menu__enlace--4" href="#contacto">
+                <svg class="icono">
+                  <use href="#i-sobre"></use>
+                </svg>
+                Contacto
+              </a>
+            </li>
           </ul>
         </nav>
       </details>
@@ -136,10 +211,21 @@
               <div class="cara__cuerpo">
                 <h1 class="titulo titulo--display">PORTFOLIO</h1>
                 <p class="lead">
-                  Bienvenido a mi portfolio. Soy Juan Estévez, desarrollador web enfocado en crear
-                  interfaces accesibles y bien estructuradas mediante HTML semántico, CSS moderno y
-                  JavaScript Vanilla con IA.
+                  Bienvenido a mi portfolio. Soy Juan Estévez, desarrollador Web Junior
+                  especializado en Frontend. Desarrollo aplicaciones web modernas, accesibles y
+                  responsive con JavaScript, Angular y PHP. Me apasiona crear interfaces accesibles
+                  y bien estructuradas mediante HTML semántico, CSS moderno y JavaScript Vanilla con
+                  IA.
                 </p>
+                <ul class="pildoras">
+                  <li class="pildora">HTML</li>
+                  <li class="pildora">CSS/Sass</li>
+                  <li class="pildora">JavaScript</li>
+                  <li class="pildora">Angular</li>
+                  <li class="pildora">PHP</li>
+                  <li class="pildora">APIs REST</li>
+                  <li class="pildora">Git</li>
+                </ul>
                 <div class="acciones">
                   <a class="boton boton--solido" href="#proyectos">
                     <svg class="icono">
@@ -152,6 +238,12 @@
                       <use href="#i-chat"></use>
                     </svg>
                     Hablemos
+                  </a>
+                  <a class="boton" href="./assets/Juan-Estevez-CV.pdf" download>
+                    <svg class="icono">
+                      <use href="#i-descargar"></use>
+                    </svg>
+                    Descargar CV
                   </a>
                 </div>
               </div>
@@ -171,28 +263,30 @@
                 <div class="sobre">
                   <div class="sobre__texto">
                     <p>
-                      Soy Juan, desarrollador web, vivo entre Barcelona y Madrid. Me apasiona la
-                      programación, el diseño y el desarrollo web y la tecnología en general. Mi
-                      pasión es el front-end, la terminal y crear cosas divertidas y locas.Me
-                      obsesiona el detalle: tipografía legible, contraste suficiente y animaciones
-                      que acompañan en vez de estorbar.
+                      Soy Juan, desarrollador web entre Barcelona y Madrid, con Grado Universitario
+                      en Multimedia (2023) y Máster Universitario en Desarrollo de Sitios y
+                      Aplicaciones Web (2025) por la UOC. Transformo diseños y requisitos complejos
+                      en productos digitales rápidos, limpios y preparados para producción,
+                      aportando una base académica sólida y enfoque práctico desde el primer día.
                     </p>
                     <p>
-                      Trabajo cerca del diseño y de la accesibilidad desde el primer commit. Cuando
-                      algo no funciona bien para todo el mundo, todavía no funciona.
+                      Cuido el detalle, el rendimiento y la accesibilidad desde el primer commit,
+                      porque un desarrollo solo está terminado cuando funciona para cualquier
+                      persona y en cualquier dispositivo. Busco un equipo donde sumar velocidad y
+                      criterio técnico trabajando con código real, integración de APIs y resolución
+                      de problemas.
                     </p>
-                  </div>
-                  <div class="sobre__datos">
-                    <div class="rodillo">
-                      <ul class="rodillo__lista">
-                        <li>HTML5</li>
-                        <li>CSS3</li>
-                        <li>JavaScript</li>
-                        <li>ESM</li>
-                        <li>Accesibilidad</li>
-                        <li>Rendimiento</li>
-                      </ul>
-                    </div>
+                    <p>
+                      A la hora de trabajar, me gusta analizar y entender bien el problema y los
+                      requisitos; planificar la estructura, los componentes y el flujo. Desarrollar
+                      escribiendo código semántico, modular y mantenible, probar revisando testing,
+                      responsive, accesibilidad y posibles errores. Por último, despliego a
+                      producción mediante Git, GitHub y deployment,
+                    </p>
+                    <p>
+                      Busco un equipo donde sumar velocidad y criterio técnico trabajando con código
+                      real, integración de APIs y resolución de problemas.
+                    </p>
                   </div>
                 </div>
               </div>
@@ -238,8 +332,11 @@
                         <svg class="icono">
                           <use href="#i-flecha-diag"></use>
                         </svg>
-                        Ver vista
+                        Demo
                       </a>
+                      <button class="tarjeta__enlace tarjeta__caso" type="button">
+                        Caso de estudio
+                      </button>
                     </div>
                   </li>
                   <li class="tarjeta">
@@ -269,8 +366,11 @@
                         <svg class="icono">
                           <use href="#i-flecha-diag"></use>
                         </svg>
-                        Ver vista
+                        Demo
                       </a>
+                      <button class="tarjeta__enlace tarjeta__caso" type="button">
+                        Caso de estudio
+                      </button>
                     </div>
                   </li>
                   <li class="tarjeta">
@@ -298,74 +398,14 @@
                         <svg class="icono">
                           <use href="#i-flecha-diag"></use>
                         </svg>
-                        Ver vista
+                        Demo
                       </a>
+                      <button class="tarjeta__enlace tarjeta__caso" type="button">
+                        Caso de estudio
+                      </button>
                     </div>
                   </li>
-                  <li class="tarjeta">
-                    <h3>Gilito</h3>
-                    <p>
-                      Control de gastos con presupuestos, alertas, gráficos en SVG y exportación a
-                      CSV y PDF.
-                    </p>
-                    <p class="tarjeta__tech">JavaScript · Vite · localStorage</p>
-                    <div class="tarjeta__acciones">
-                      <a
-                        class="tarjeta__enlace"
-                        href="https://github.com/VJuanEstevez/11_Gilito"
-                        target="_blank"
-                        rel="noreferrer"
-                      >
-                        <svg class="icono">
-                          <use href="#i-github"></use>
-                        </svg>
-                        Ver código
-                      </a>
-                      <a
-                        class="tarjeta__enlace"
-                        href="https://vjuanestevez.github.io/11_Gilito/"
-                        target="_blank"
-                        rel="noreferrer"
-                      >
-                        <svg class="icono">
-                          <use href="#i-flecha-diag"></use>
-                        </svg>
-                        Ver vista
-                      </a>
-                    </div>
-                  </li>
-                  <li class="tarjeta">
-                    <h3>Sonora Club</h3>
-                    <p>
-                      Sala de conciertos en Madrid: cartel, cuenta atrás para el próximo directo y
-                      zonas del recinto.
-                    </p>
-                    <p class="tarjeta__tech">HTML5 · CSS3 · Vite</p>
-                    <div class="tarjeta__acciones">
-                      <a
-                        class="tarjeta__enlace"
-                        href="https://github.com/VJuanEstevez/10_SonoraClub"
-                        target="_blank"
-                        rel="noreferrer"
-                      >
-                        <svg class="icono">
-                          <use href="#i-github"></use>
-                        </svg>
-                        Ver código
-                      </a>
-                      <a
-                        class="tarjeta__enlace"
-                        href="https://vjuanestevez.github.io/10_SonoraClub/"
-                        target="_blank"
-                        rel="noreferrer"
-                      >
-                        <svg class="icono">
-                          <use href="#i-flecha-diag"></use>
-                        </svg>
-                        Ver vista
-                      </a>
-                    </div>
-                  </li>
+
                   <li class="tarjeta">
                     <h3>PicGallery</h3>
                     <p>
@@ -394,42 +434,14 @@
                         <svg class="icono">
                           <use href="#i-flecha-diag"></use>
                         </svg>
-                        Ver vista
+                        Demo
                       </a>
+                      <button class="tarjeta__enlace tarjeta__caso" type="button">
+                        Caso de estudio
+                      </button>
                     </div>
                   </li>
-                  <li class="tarjeta">
-                    <h3>AIRE · TV y Radio</h3>
-                    <p>
-                      Radio y televisión en directo con reproductor HLS, lista de emisoras y
-                      mini-player persistente.
-                    </p>
-                    <p class="tarjeta__tech">JavaScript · Vite · hls.js</p>
-                    <div class="tarjeta__acciones">
-                      <a
-                        class="tarjeta__enlace"
-                        href="https://github.com/VJuanEstevez/8_TVRadio"
-                        target="_blank"
-                        rel="noreferrer"
-                      >
-                        <svg class="icono">
-                          <use href="#i-github"></use>
-                        </svg>
-                        Ver código
-                      </a>
-                      <a
-                        class="tarjeta__enlace"
-                        href="https://vjuanestevez.github.io/8_TVRadio/"
-                        target="_blank"
-                        rel="noreferrer"
-                      >
-                        <svg class="icono">
-                          <use href="#i-flecha-diag"></use>
-                        </svg>
-                        Ver vista
-                      </a>
-                    </div>
-                  </li>
+
                   <li class="tarjeta">
                     <h3>Armin van Buuren</h3>
                     <p>
@@ -458,21 +470,21 @@
                         <svg class="icono">
                           <use href="#i-flecha-diag"></use>
                         </svg>
-                        Ver vista
+                        Demo
                       </a>
+                      <button class="tarjeta__enlace tarjeta__caso" type="button">
+                        Caso de estudio
+                      </button>
                     </div>
                   </li>
                   <li class="tarjeta">
-                    <h3>Top 25 Synthwave</h3>
-                    <p>
-                      Los 25 temas electrónicos que definieron los 80, con filtros, fichas y vídeo
-                      de cada canción.
-                    </p>
-                    <p class="tarjeta__tech">JavaScript · Vite · YouTube</p>
+                    <h3>Find That Tune</h3>
+                    <p>Adivina la canción: escucha un fragmento y acierta título y artista.</p>
+                    <p class="tarjeta__tech">JavaScript · Vite · Web Audio</p>
                     <div class="tarjeta__acciones">
                       <a
                         class="tarjeta__enlace"
-                        href="https://github.com/VJuanEstevez/5_Top25SythWave"
+                        href="https://github.com/VJuanEstevez/6_FindThatTune"
                         target="_blank"
                         rel="noreferrer"
                       >
@@ -483,15 +495,18 @@
                       </a>
                       <a
                         class="tarjeta__enlace"
-                        href="https://vjuanestevez.github.io/5_Top25SythWave/"
+                        href="https://vjuanestevez.github.io/6_FindThatTune/"
                         target="_blank"
                         rel="noreferrer"
                       >
                         <svg class="icono">
                           <use href="#i-flecha-diag"></use>
                         </svg>
-                        Ver vista
+                        Demo
                       </a>
+                      <button class="tarjeta__enlace tarjeta__caso" type="button">
+                        Caso de estudio
+                      </button>
                     </div>
                   </li>
                 </ul>
@@ -506,7 +521,7 @@
                   menos de 24 horas
                 </p>
                 <p>
-                  <a class="boton boton--solido" href="mailto:hola@juanestevez.dev">
+                  <a class="boton boton--solido" href="mailto:juanantonio.estevez@gmail.com">
                     <svg class="icono">
                       <use href="#i-sobre"></use>
                     </svg>
@@ -515,7 +530,7 @@
                 </p>
                 <ul class="enlaces">
                   <li>
-                    <a href="https://github.com/VJuanEstevez">
+                    <a href="https://github.com/VJuanEstevez" target="_blank" rel="noreferrer">
                       <svg class="icono">
                         <use href="#i-github"></use>
                       </svg>
@@ -523,7 +538,11 @@
                     </a>
                   </li>
                   <li>
-                    <a href="https://www.linkedin.com/in/juanestevez">
+                    <a
+                      href="https://www.linkedin.com/in/juanestevez"
+                      target="_blank"
+                      rel="noreferrer"
+                    >
                       <svg class="icono">
                         <use href="#i-linkedin"></use>
                       </svg>
@@ -531,7 +550,7 @@
                     </a>
                   </li>
                   <li>
-                    <a href="mailto:vjuanestevez@gmail.com">
+                    <a href="mailto:juanantonio.estevez@gmail.com">
                       <svg class="icono">
                         <use href="#i-sobre"></use>
                       </svg>
@@ -561,6 +580,11 @@
     <footer class="pie">
       <p>© 2026 Juan Estevez</p>
     </footer>
+
+    <dialog id="caso-estudio" class="caso" aria-labelledby="caso-titulo">
+      <button class="caso__cerrar" type="button" aria-label="Cerrar">✕</button>
+      <div class="caso__contenido"></div>
+    </dialog>
 
     <script type="module" src="./main.js"></script>
   </body>

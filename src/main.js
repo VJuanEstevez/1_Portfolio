@@ -2,6 +2,8 @@
 import { initScene } from "./js/scene.js";
 import { initNavigation, sincronizar, aplicarHashInicial } from "./js/navigation.js";
 import { initTypewriter } from "./js/typewriter.js";
+import { initCaseStudy } from "./js/casestudy.js";
+import { initTicker } from "./js/ticker.js";
 
 document.documentElement.classList.add("js");
 
@@ -12,5 +14,7 @@ if ("scrollRestoration" in window.history) {
 
 initTypewriter();
 initNavigation();
+initCaseStudy();
+initTicker();
 initScene(sincronizar);
 aplicarHashInicial();
