@@ -1,591 +1,451 @@
 <!doctype html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Portfolio de Juan Estévez, desarrollador web junior especializado en JavaScript, Angular, PHP, accesibilidad y desarrollo frontend."
-    />
-    <meta name="theme-color" content="#0b0b12" />
-    <title>Juan Estévez | Desarrollador Web Junior | Angular · JavaScript · PHP</title>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="./css/global.css" />
-    <link rel="stylesheet" href="./css/prism.css" />
-  </head>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Portfolio de Juan Estévez, desarrollador web junior especializado en JavaScript, Angular, PHP, accesibilidad y desarrollo frontend." />
+  <meta name="theme-color" content="#0b0b12" />
+  <title>Juan Estévez | Desarrollador Web Junior | Angular · JavaScript · PHP</title>
 
-  <body>
-    <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="./css/global.css" />
+  <link rel="stylesheet" href="./css/prism.css" />
+</head>
 
-    <!-- Sprite de iconos: <symbol> referenciados con <use>, sin ARIA -->
-    <svg class="sprite" hidden>
-      <symbol
-        id="i-flecha"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        stroke-width="1.75"
-        stroke-linecap="round"
-        stroke-linejoin="round"
-      >
-        <path d="M4 12h15M13 6l6 6-6 6" />
-      </symbol>
-      <symbol
-        id="i-flecha-diag"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        stroke-width="1.75"
-        stroke-linecap="round"
-        stroke-linejoin="round"
-      >
-        <path d="M7 17 17 7M9 7h8v8" />
-      </symbol>
-      <symbol
-        id="i-chat"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        stroke-width="1.75"
-        stroke-linecap="round"
-        stroke-linejoin="round"
-      >
-        <path
-          d="M20.5 11.5a7.5 7.5 0 0 1-7.5 7.5H9l-4.5 3v-4.4A7.5 7.5 0 0 1 13 4a7.5 7.5 0 0 1 7.5 7.5Z"
-        />
-      </symbol>
-      <symbol
-        id="i-sobre"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        stroke-width="1.75"
-        stroke-linecap="round"
-        stroke-linejoin="round"
-      >
-        <rect x="2.75" y="4.75" width="18.5" height="14.5" rx="2.5" />
-        <path d="m3.75 7 8.25 6 8.25-6" />
-      </symbol>
-      <symbol id="i-github" viewBox="0 0 24 24">
-        <path
-          fill="currentColor"
-          fill-rule="evenodd"
-          d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48l-.01-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85l-.01 2.75c0 .26.18.57.69.48A10 10 0 0 0 12 2Z"
-        />
-      </symbol>
-      <symbol id="i-linkedin" viewBox="0 0 24 24">
-        <path
-          fill="currentColor"
-          d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.65h.05c.53-1 1.83-2.06 3.77-2.06C20.66 8.59 22 10.4 22 14v7h-4v-6.2c0-1.48-.03-3.38-2.06-3.38-2.07 0-2.39 1.6-2.39 3.27V21h-4V9Z"
-        />
-      </symbol>
-      <symbol
-        id="i-menu"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        stroke-width="1.75"
-        stroke-linecap="round"
-      >
-        <path d="M4 7h16M4 12h16M4 17h16" />
-      </symbol>
-      <symbol
-        id="i-cerrar"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        stroke-width="1.75"
-        stroke-linecap="round"
-      >
-        <path d="m6 6 12 12M18 6 6 18" />
-      </symbol>
-      <symbol
-        id="i-inicio"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        stroke-width="1.75"
-        stroke-linecap="round"
-        stroke-linejoin="round"
-      >
-        <path d="M3 11.5 12 4l9 7.5M5 10v9h14v-9" />
-      </symbol>
-      <symbol
-        id="i-sobre-mi"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        stroke-width="1.75"
-        stroke-linecap="round"
-        stroke-linejoin="round"
-      >
-        <circle cx="12" cy="8" r="4" />
-        <path d="M4 20a8 8 0 0 1 16 0" />
-      </symbol>
-      <symbol
-        id="i-proyectos"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        stroke-width="1.75"
-        stroke-linecap="round"
-        stroke-linejoin="round"
-      >
-        <rect x="3" y="4" width="18" height="14" rx="2" />
-        <path d="M3 9h18" />
-      </symbol>
-      <symbol
-        id="i-descargar"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        stroke-width="1.75"
-        stroke-linecap="round"
-        stroke-linejoin="round"
-      >
-        <path d="M12 4v11M7 10l5 5 5-5M5 20h14" />
-      </symbol>
-    </svg>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
 
-    <header class="cabecera">
-      <a class="marca" href="#inicio">JUAN ESTEVEZ<span class="marca__punto">.</span></a>
-      <details class="drawer" data-drawer open>
-        <summary class="drawer__boton">
-          <svg class="icono icono--abrir">
-            <use href="#i-menu"></use>
-          </svg>
-          <svg class="icono icono--cerrar">
-            <use href="#i-cerrar"></use>
-          </svg>
-        </summary>
-        <nav class="menu">
-          <ul class="menu__lista">
-            <li>
-              <a class="menu__enlace menu__enlace--1" href="#inicio">
-                <svg class="icono">
-                  <use href="#i-inicio"></use>
-                </svg>
-                Inicio
-              </a>
-            </li>
-            <li>
-              <a class="menu__enlace menu__enlace--2" href="#sobre-mi">
-                <svg class="icono">
-                  <use href="#i-sobre-mi"></use>
-                </svg>
-                Sobre mí
-              </a>
-            </li>
-            <li>
-              <a class="menu__enlace menu__enlace--3" href="#proyectos">
-                <svg class="icono">
-                  <use href="#i-proyectos"></use>
-                </svg>
-                Proyectos
-              </a>
-            </li>
-            <li>
-              <a class="menu__enlace menu__enlace--4" href="#contacto">
-                <svg class="icono">
-                  <use href="#i-sobre"></use>
-                </svg>
-                Contacto
-              </a>
-            </li>
-          </ul>
-        </nav>
-      </details>
-    </header>
+  <!-- Sprite de iconos: <symbol> referenciados con <use>, sin ARIA -->
+  <svg class="sprite" hidden>
+    <symbol id="i-flecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+      stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 12h15M13 6l6 6-6 6" />
+    </symbol>
+    <symbol id="i-flecha-diag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+      stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7 17 17 7M9 7h8v8" />
+    </symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
+      stroke-linejoin="round">
+      <path d="M20.5 11.5a7.5 7.5 0 0 1-7.5 7.5H9l-4.5 3v-4.4A7.5 7.5 0 0 1 13 4a7.5 7.5 0 0 1 7.5 7.5Z" />
+    </symbol>
+    <symbol id="i-sobre" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+      stroke-linecap="round" stroke-linejoin="round">
+      <rect x="2.75" y="4.75" width="18.5" height="14.5" rx="2.5" />
+      <path d="m3.75 7 8.25 6 8.25-6" />
+    </symbol>
+    <symbol id="i-github" viewBox="0 0 24 24">
+      <path fill="currentColor" fill-rule="evenodd"
+        d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48l-.01-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85l-.01 2.75c0 .26.18.57.69.48A10 10 0 0 0 12 2Z" />
+    </symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24">
+      <path fill="currentColor"
+        d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.65h.05c.53-1 1.83-2.06 3.77-2.06C20.66 8.59 22 10.4 22 14v7h-4v-6.2c0-1.48-.03-3.38-2.06-3.38-2.07 0-2.39 1.6-2.39 3.27V21h-4V9Z" />
+    </symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+      stroke-linecap="round">
+      <path d="M4 7h16M4 12h16M4 17h16" />
+    </symbol>
+    <symbol id="i-cerrar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+      stroke-linecap="round">
+      <path d="m6 6 12 12M18 6 6 18" />
+    </symbol>
+    <symbol id="i-inicio" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+      stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 11.5 12 4l9 7.5M5 10v9h14v-9" />
+    </symbol>
+    <symbol id="i-sobre-mi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+      stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="8" r="4" />
+      <path d="M4 20a8 8 0 0 1 16 0" />
+    </symbol>
+    <symbol id="i-proyectos" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+      stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="4" width="18" height="14" rx="2" />
+      <path d="M3 9h18" />
+    </symbol>
+    <symbol id="i-descargar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+      stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 4v11M7 10l5 5 5-5M5 20h14" />
+    </symbol>
+  </svg>
 
-    <main id="contenido" tabindex="-1">
-      <div class="track" data-track>
-        <div class="escena">
-          <div class="prism" data-prism>
-            <section id="inicio" class="cara cara--1 cara--media" tabindex="-1">
-              <div class="cara__cuerpo">
-                <h1 class="titulo titulo--display">PORTFOLIO</h1>
-                <p class="lead">
-                  Bienvenido a mi portfolio. Soy Juan Estévez, desarrollador Web Junior
-                  especializado en Frontend. Desarrollo aplicaciones web modernas, accesibles y
-                  responsive con JavaScript, Angular y PHP. Me apasiona crear interfaces accesibles
-                  y bien estructuradas mediante HTML semántico, CSS moderno y JavaScript Vanilla con
-                  IA.
-                </p>
-                <ul class="pildoras">
-                  <li class="pildora">HTML</li>
-                  <li class="pildora">CSS/Sass</li>
-                  <li class="pildora">JavaScript</li>
-                  <li class="pildora">Angular</li>
-                  <li class="pildora">PHP</li>
-                  <li class="pildora">APIs REST</li>
-                  <li class="pildora">Git</li>
-                </ul>
-                <div class="acciones">
-                  <a class="boton boton--solido" href="#proyectos">
-                    <svg class="icono">
-                      <use href="#i-flecha"></use>
-                    </svg>
-                    Ver proyectos
-                  </a>
-                  <a class="boton" href="#contacto">
-                    <svg class="icono">
-                      <use href="#i-chat"></use>
-                    </svg>
-                    Hablemos
-                  </a>
-                  <a class="boton" href="./assets/Juan-Estevez-CV.pdf" download>
-                    <svg class="icono">
-                      <use href="#i-descargar"></use>
-                    </svg>
-                    Descargar CV
-                  </a>
+  <header class="cabecera">
+    <a class="marca" href="#inicio">JUAN ESTEVEZ<span class="marca__punto">.</span></a>
+    <details class="drawer" data-drawer open>
+      <summary class="drawer__boton">
+        <svg class="icono icono--abrir">
+          <use href="#i-menu"></use>
+        </svg>
+        <svg class="icono icono--cerrar">
+          <use href="#i-cerrar"></use>
+        </svg>
+      </summary>
+      <nav class="menu">
+        <ul class="menu__lista">
+          <li>
+            <a class="menu__enlace menu__enlace--1" href="#inicio">
+              <svg class="icono">
+                <use href="#i-inicio"></use>
+              </svg>
+              Inicio
+            </a>
+          </li>
+          <li>
+            <a class="menu__enlace menu__enlace--2" href="#sobre-mi">
+              <svg class="icono">
+                <use href="#i-sobre-mi"></use>
+              </svg>
+              Sobre mí
+            </a>
+          </li>
+          <li>
+            <a class="menu__enlace menu__enlace--3" href="#proyectos">
+              <svg class="icono">
+                <use href="#i-proyectos"></use>
+              </svg>
+              Proyectos
+            </a>
+          </li>
+          <li>
+            <a class="menu__enlace menu__enlace--4" href="#contacto">
+              <svg class="icono">
+                <use href="#i-sobre"></use>
+              </svg>
+              Contacto
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </details>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <div class="track" data-track>
+      <div class="escena">
+        <div class="prism" data-prism>
+          <section id="inicio" class="cara cara--1 cara--media" tabindex="-1">
+            <div class="cara__cuerpo">
+              <h1 class="titulo titulo--display">PORTFOLIO</h1>
+              <p class="lead">
+                Bienvenido a mi portfolio. Soy Juan Estévez, desarrollador Web
+                especializado en Frontend. Desarrollo aplicaciones web modernas, accesibles y
+                responsive con JavaScript, Angular y PHP. Me apasiona crear interfaces accesibles
+                y bien estructuradas mediante HTML semántico, CSS moderno y JavaScript Vanilla con
+                IA.
+              </p>
+              <ul class="pildoras">
+                <li class="pildora">HTML</li>
+                <li class="pildora">CSS/Sass</li>
+                <li class="pildora">JavaScript</li>
+                <li class="pildora">Angular</li>
+                <li class="pildora">PHP</li>
+                <li class="pildora">APIs REST</li>
+                <li class="pildora">Git</li>
+              </ul>
+              <div class="acciones">
+                <a class="boton boton--solido" href="#proyectos">
+                  <svg class="icono">
+                    <use href="#i-flecha"></use>
+                  </svg>
+                  Ver proyectos
+                </a>
+                <a class="boton" href="#contacto">
+                  <svg class="icono">
+                    <use href="#i-chat"></use>
+                  </svg>
+                  Hablemos
+                </a>
+                <a class="boton" href="./assets/Juan-Estevez-CV.pdf" download>
+                  <svg class="icono">
+                    <use href="#i-descargar"></use>
+                  </svg>
+                  Descargar CV
+                </a>
+              </div>
+            </div>
+            <figure class="cara__media">
+              <img src="https://picsum.photos/seed/inicio/900/1400"
+                alt="Retrato de trabajo de Juan Estévez en su escritorio" width="900" height="1400" />
+            </figure>
+          </section>
+
+          <section id="sobre-mi" class="cara cara--2 cara--media cara--media-izq" tabindex="-1">
+            <div class="cara__cuerpo">
+              <h2 class="etiqueta titulo">Sobre Mí</h2>
+              <div class="sobre">
+                <div class="sobre__texto">
+                  <p>
+                    Soy Juan, desarrollador web entre Barcelona y Madrid, con Grado Universitario
+                    en Multimedia (2023) y Máster Universitario en Desarrollo de Sitios y
+                    Aplicaciones Web (2025) por la UOC. Transformo diseños y requisitos complejos
+                    en productos digitales rápidos, limpios y preparados para producción,
+                    aportando una base académica sólida y enfoque práctico desde el primer día.
+                  </p>
+                  <p>
+                    Cuido el detalle, el rendimiento y la accesibilidad desde el primer commit,
+                    porque un desarrollo solo está terminado cuando funciona para cualquier
+                    persona y en cualquier dispositivo. Busco un equipo donde sumar velocidad y
+                    criterio técnico trabajando con código real, integración de APIs y resolución
+                    de problemas.
+                  </p>
+                  <p>
+                    A la hora de trabajar, me gusta analizar y entender bien el problema y los
+                    requisitos; planificar la estructura, los componentes y el flujo. Desarrollar
+                    escribiendo código semántico, modular y mantenible, probar revisando testing,
+                    responsive, accesibilidad y posibles errores. Por último, despliego a
+                    producción mediante Git, GitHub y deployment,
+                  </p>
+                  <p>
+                    Busco un equipo donde sumar velocidad y criterio técnico trabajando con código
+                    real, integración de APIs y resolución de problemas.
+                  </p>
                 </div>
               </div>
-              <figure class="cara__media">
-                <img
-                  src="https://picsum.photos/seed/inicio/900/1400"
-                  alt="Retrato de trabajo de Juan Estévez en su escritorio"
-                  width="900"
-                  height="1400"
-                />
-              </figure>
-            </section>
+            </div>
+            <figure class="cara__media">
+              <img src="https://picsum.photos/seed/sobremi/900/1400" alt="Juan Estévez revisando código en un portátil"
+                width="900" height="1400" />
+            </figure>
+          </section>
 
-            <section id="sobre-mi" class="cara cara--2 cara--media cara--media-izq" tabindex="-1">
-              <div class="cara__cuerpo">
-                <h2 class="etiqueta titulo">Sobre Mí</h2>
-                <div class="sobre">
-                  <div class="sobre__texto">
-                    <p>
-                      Soy Juan, desarrollador web entre Barcelona y Madrid, con Grado Universitario
-                      en Multimedia (2023) y Máster Universitario en Desarrollo de Sitios y
-                      Aplicaciones Web (2025) por la UOC. Transformo diseños y requisitos complejos
-                      en productos digitales rápidos, limpios y preparados para producción,
-                      aportando una base académica sólida y enfoque práctico desde el primer día.
-                    </p>
-                    <p>
-                      Cuido el detalle, el rendimiento y la accesibilidad desde el primer commit,
-                      porque un desarrollo solo está terminado cuando funciona para cualquier
-                      persona y en cualquier dispositivo. Busco un equipo donde sumar velocidad y
-                      criterio técnico trabajando con código real, integración de APIs y resolución
-                      de problemas.
-                    </p>
-                    <p>
-                      A la hora de trabajar, me gusta analizar y entender bien el problema y los
-                      requisitos; planificar la estructura, los componentes y el flujo. Desarrollar
-                      escribiendo código semántico, modular y mantenible, probar revisando testing,
-                      responsive, accesibilidad y posibles errores. Por último, despliego a
-                      producción mediante Git, GitHub y deployment,
-                    </p>
-                    <p>
-                      Busco un equipo donde sumar velocidad y criterio técnico trabajando con código
-                      real, integración de APIs y resolución de problemas.
-                    </p>
-                  </div>
-                </div>
-              </div>
-              <figure class="cara__media">
-                <img
-                  src="https://picsum.photos/seed/sobremi/900/1400"
-                  alt="Juan Estévez revisando código en un portátil"
-                  width="900"
-                  height="1400"
-                />
-              </figure>
-            </section>
-
-            <section id="proyectos" class="cara cara--3" tabindex="-1">
-              <div class="cara__cuerpo">
-                <h2 class="etiqueta titulo">Proyectos</h2>
-                <ul class="rejilla">
-                  <li class="tarjeta">
-                    <h3>DeskPRO</h3>
-                    <p>
-                      Dashboard de productividad con calendario, pomodoro, clima, tareas, notas y
-                      generador de contraseñas.
-                    </p>
-                    <p class="tarjeta__tech">JavaScript · Vite · localStorage</p>
-                    <div class="tarjeta__acciones">
-                      <a
-                        class="tarjeta__enlace"
-                        href="https://github.com/VJuanEstevez/2_DeskPRO"
-                        target="_blank"
-                        rel="noreferrer"
-                      >
-                        <svg class="icono">
-                          <use href="#i-github"></use>
-                        </svg>
-                        Ver código
-                      </a>
-                      <a
-                        class="tarjeta__enlace"
-                        href="https://vjuanestevez.github.io/2_DeskPRO/"
-                        target="_blank"
-                        rel="noreferrer"
-                      >
-                        <svg class="icono">
-                          <use href="#i-flecha-diag"></use>
-                        </svg>
-                        Demo
-                      </a>
-                      <button class="tarjeta__enlace tarjeta__caso" type="button">
-                        Caso de estudio
-                      </button>
-                    </div>
-                  </li>
-                  <li class="tarjeta">
-                    <h3>Secretos de claqueta</h3>
-                    <p>
-                      Pósters, leyendas y cinco secretos de rodaje por película, con datos de TMDB.
-                    </p>
-                    <p class="tarjeta__tech">JavaScript · Vite · TMDB</p>
-                    <div class="tarjeta__acciones">
-                      <a
-                        class="tarjeta__enlace"
-                        href="https://github.com/VJuanEstevez/3_SecretosDeClaqueta"
-                        target="_blank"
-                        rel="noreferrer"
-                      >
-                        <svg class="icono">
-                          <use href="#i-github"></use>
-                        </svg>
-                        Ver código
-                      </a>
-                      <a
-                        class="tarjeta__enlace"
-                        href="https://vjuanestevez.github.io/3_SecretosDeClaqueta/"
-                        target="_blank"
-                        rel="noreferrer"
-                      >
-                        <svg class="icono">
-                          <use href="#i-flecha-diag"></use>
-                        </svg>
-                        Demo
-                      </a>
-                      <button class="tarjeta__enlace tarjeta__caso" type="button">
-                        Caso de estudio
-                      </button>
-                    </div>
-                  </li>
-                  <li class="tarjeta">
-                    <h3>BlaBlaNotes</h3>
-                    <p>Listas de notas por voz o teclado, guardadas solo en tu dispositivo.</p>
-                    <p class="tarjeta__tech">JavaScript · Vite · Web Speech</p>
-                    <div class="tarjeta__acciones">
-                      <a
-                        class="tarjeta__enlace"
-                        href="https://github.com/VJuanEstevez/4_BlaBlaNotes"
-                        target="_blank"
-                        rel="noreferrer"
-                      >
-                        <svg class="icono">
-                          <use href="#i-github"></use>
-                        </svg>
-                        Ver código
-                      </a>
-                      <a
-                        class="tarjeta__enlace"
-                        href="https://vjuanestevez.github.io/4_BlaBlaNotes/"
-                        target="_blank"
-                        rel="noreferrer"
-                      >
-                        <svg class="icono">
-                          <use href="#i-flecha-diag"></use>
-                        </svg>
-                        Demo
-                      </a>
-                      <button class="tarjeta__enlace tarjeta__caso" type="button">
-                        Caso de estudio
-                      </button>
-                    </div>
-                  </li>
-
-                  <li class="tarjeta">
-                    <h3>PicGallery</h3>
-                    <p>
-                      Archivo visual para organizar colecciones: subida, carpetas, metadatos,
-                      favoritos y lightbox.
-                    </p>
-                    <p class="tarjeta__tech">JavaScript · Vite · localStorage</p>
-                    <div class="tarjeta__acciones">
-                      <a
-                        class="tarjeta__enlace"
-                        href="https://github.com/VJuanEstevez/7_PicGallery"
-                        target="_blank"
-                        rel="noreferrer"
-                      >
-                        <svg class="icono">
-                          <use href="#i-github"></use>
-                        </svg>
-                        Ver código
-                      </a>
-                      <a
-                        class="tarjeta__enlace"
-                        href="https://vjuanestevez.github.io/7_PicGallery/"
-                        target="_blank"
-                        rel="noreferrer"
-                      >
-                        <svg class="icono">
-                          <use href="#i-flecha-diag"></use>
-                        </svg>
-                        Demo
-                      </a>
-                      <button class="tarjeta__enlace tarjeta__caso" type="button">
-                        Caso de estudio
-                      </button>
-                    </div>
-                  </li>
-
-                  <li class="tarjeta">
-                    <h3>Armin van Buuren</h3>
-                    <p>
-                      Homenaje al dj: trayectoria, sesiones imprescindibles, sus diez temas y un
-                      ecualizador animado.
-                    </p>
-                    <p class="tarjeta__tech">JavaScript · Vite · CSS3</p>
-                    <div class="tarjeta__acciones">
-                      <a
-                        class="tarjeta__enlace"
-                        href="https://github.com/VJuanEstevez/9_ArminVanBuuren"
-                        target="_blank"
-                        rel="noreferrer"
-                      >
-                        <svg class="icono">
-                          <use href="#i-github"></use>
-                        </svg>
-                        Ver código
-                      </a>
-                      <a
-                        class="tarjeta__enlace"
-                        href="https://vjuanestevez.github.io/9_ArminVanBuuren/"
-                        target="_blank"
-                        rel="noreferrer"
-                      >
-                        <svg class="icono">
-                          <use href="#i-flecha-diag"></use>
-                        </svg>
-                        Demo
-                      </a>
-                      <button class="tarjeta__enlace tarjeta__caso" type="button">
-                        Caso de estudio
-                      </button>
-                    </div>
-                  </li>
-                  <li class="tarjeta">
-                    <h3>Find That Tune</h3>
-                    <p>Adivina la canción: escucha un fragmento y acierta título y artista.</p>
-                    <p class="tarjeta__tech">JavaScript · Vite · Web Audio</p>
-                    <div class="tarjeta__acciones">
-                      <a
-                        class="tarjeta__enlace"
-                        href="https://github.com/VJuanEstevez/6_FindThatTune"
-                        target="_blank"
-                        rel="noreferrer"
-                      >
-                        <svg class="icono">
-                          <use href="#i-github"></use>
-                        </svg>
-                        Ver código
-                      </a>
-                      <a
-                        class="tarjeta__enlace"
-                        href="https://vjuanestevez.github.io/6_FindThatTune/"
-                        target="_blank"
-                        rel="noreferrer"
-                      >
-                        <svg class="icono">
-                          <use href="#i-flecha-diag"></use>
-                        </svg>
-                        Demo
-                      </a>
-                      <button class="tarjeta__enlace tarjeta__caso" type="button">
-                        Caso de estudio
-                      </button>
-                    </div>
-                  </li>
-                </ul>
-              </div>
-            </section>
-
-            <section id="contacto" class="cara cara--4 cara--media" tabindex="-1">
-              <div class="cara__cuerpo">
-                <h2 class="etiqueta titulo">Contacto</h2>
-                <p class="lead">
-                  ¿Buscas un desarrollador web para tu equipo o proyecto? Escríbeme y te respondo en
-                  menos de 24 horas
-                </p>
-                <p>
-                  <a class="boton boton--solido" href="mailto:juanantonio.estevez@gmail.com">
-                    <svg class="icono">
-                      <use href="#i-sobre"></use>
-                    </svg>
-                    Enviar mensaje
-                  </a>
-                </p>
-                <ul class="enlaces">
-                  <li>
-                    <a href="https://github.com/VJuanEstevez" target="_blank" rel="noreferrer">
+          <section id="proyectos" class="cara cara--3" tabindex="-1">
+            <div class="cara__cuerpo">
+              <h2 class="etiqueta titulo">Proyectos</h2>
+              <ul class="rejilla">
+                <li class="tarjeta">
+                  <h3>DeskPRO</h3>
+                  <p>
+                    Dashboard de productividad con calendario, pomodoro, clima, tareas, notas y
+                    generador de contraseñas.
+                  </p>
+                  <p class="tarjeta__tech">JavaScript · Vite · localStorage</p>
+                  <div class="tarjeta__acciones">
+                    <a class="tarjeta__enlace" href="https://github.com/VJuanEstevez/2_DeskPRO" target="_blank"
+                      rel="noreferrer">
                       <svg class="icono">
                         <use href="#i-github"></use>
                       </svg>
-                      GitHub
+                      Ver código
                     </a>
-                  </li>
-                  <li>
-                    <a
-                      href="https://www.linkedin.com/in/juanestevez"
-                      target="_blank"
-                      rel="noreferrer"
-                    >
+                    <a class="tarjeta__enlace" href="https://vjuanestevez.github.io/2_DeskPRO/" target="_blank"
+                      rel="noreferrer">
                       <svg class="icono">
-                        <use href="#i-linkedin"></use>
+                        <use href="#i-flecha-diag"></use>
                       </svg>
-                      LinkedIn
+                      Demo
                     </a>
-                  </li>
-                  <li>
-                    <a href="mailto:juanantonio.estevez@gmail.com">
+                    <button class="tarjeta__enlace tarjeta__caso" type="button">
+                      Caso de estudio
+                    </button>
+                  </div>
+                </li>
+                <li class="tarjeta">
+                  <h3>Secretos de claqueta</h3>
+                  <p>
+                    Pósters, leyendas y cinco secretos de rodaje por película, con datos de TMDB.
+                  </p>
+                  <p class="tarjeta__tech">JavaScript · Vite · TMDB</p>
+                  <div class="tarjeta__acciones">
+                    <a class="tarjeta__enlace" href="https://github.com/VJuanEstevez/3_SecretosDeClaqueta"
+                      target="_blank" rel="noreferrer">
                       <svg class="icono">
-                        <use href="#i-sobre"></use>
+                        <use href="#i-github"></use>
                       </svg>
-                      Email
+                      Ver código
                     </a>
-                  </li>
-                </ul>
-              </div>
-              <figure class="cara__media">
-                <img
-                  src="https://picsum.photos/seed/contacto/900/1400"
-                  alt="Silla vacía frente a un escritorio, invitando a la conversación"
-                  width="900"
-                  height="1400"
-                />
-              </figure>
-            </section>
-          </div>
+                    <a class="tarjeta__enlace" href="https://vjuanestevez.github.io/3_SecretosDeClaqueta/"
+                      target="_blank" rel="noreferrer">
+                      <svg class="icono">
+                        <use href="#i-flecha-diag"></use>
+                      </svg>
+                      Demo
+                    </a>
+                    <button class="tarjeta__enlace tarjeta__caso" type="button">
+                      Caso de estudio
+                    </button>
+                  </div>
+                </li>
+                <li class="tarjeta">
+                  <h3>BlaBlaNotes</h3>
+                  <p>Listas de notas por voz o teclado, guardadas solo en tu dispositivo.</p>
+                  <p class="tarjeta__tech">JavaScript · Vite · Web Speech</p>
+                  <div class="tarjeta__acciones">
+                    <a class="tarjeta__enlace" href="https://github.com/VJuanEstevez/4_BlaBlaNotes" target="_blank"
+                      rel="noreferrer">
+                      <svg class="icono">
+                        <use href="#i-github"></use>
+                      </svg>
+                      Ver código
+                    </a>
+                    <a class="tarjeta__enlace" href="https://vjuanestevez.github.io/4_BlaBlaNotes/" target="_blank"
+                      rel="noreferrer">
+                      <svg class="icono">
+                        <use href="#i-flecha-diag"></use>
+                      </svg>
+                      Demo
+                    </a>
+                    <button class="tarjeta__enlace tarjeta__caso" type="button">
+                      Caso de estudio
+                    </button>
+                  </div>
+                </li>
+
+                <li class="tarjeta">
+                  <h3>PicGallery</h3>
+                  <p>
+                    Archivo visual para organizar colecciones: subida, carpetas, metadatos,
+                    favoritos y lightbox.
+                  </p>
+                  <p class="tarjeta__tech">JavaScript · Vite · localStorage</p>
+                  <div class="tarjeta__acciones">
+                    <a class="tarjeta__enlace" href="https://github.com/VJuanEstevez/7_PicGallery" target="_blank"
+                      rel="noreferrer">
+                      <svg class="icono">
+                        <use href="#i-github"></use>
+                      </svg>
+                      Ver código
+                    </a>
+                    <a class="tarjeta__enlace" href="https://vjuanestevez.github.io/7_PicGallery/" target="_blank"
+                      rel="noreferrer">
+                      <svg class="icono">
+                        <use href="#i-flecha-diag"></use>
+                      </svg>
+                      Demo
+                    </a>
+                    <button class="tarjeta__enlace tarjeta__caso" type="button">
+                      Caso de estudio
+                    </button>
+                  </div>
+                </li>
+
+                <li class="tarjeta">
+                  <h3>Armin van Buuren</h3>
+                  <p>
+                    Homenaje al dj: trayectoria, sesiones imprescindibles, sus diez temas y un
+                    ecualizador animado.
+                  </p>
+                  <p class="tarjeta__tech">JavaScript · Vite · CSS3</p>
+                  <div class="tarjeta__acciones">
+                    <a class="tarjeta__enlace" href="https://github.com/VJuanEstevez/9_ArminVanBuuren" target="_blank"
+                      rel="noreferrer">
+                      <svg class="icono">
+                        <use href="#i-github"></use>
+                      </svg>
+                      Ver código
+                    </a>
+                    <a class="tarjeta__enlace" href="https://vjuanestevez.github.io/9_ArminVanBuuren/" target="_blank"
+                      rel="noreferrer">
+                      <svg class="icono">
+                        <use href="#i-flecha-diag"></use>
+                      </svg>
+                      Demo
+                    </a>
+                    <button class="tarjeta__enlace tarjeta__caso" type="button">
+                      Caso de estudio
+                    </button>
+                  </div>
+                </li>
+                <li class="tarjeta">
+                  <h3>Find That Tune</h3>
+                  <p>Adivina la canción: escucha un fragmento y acierta título y artista.</p>
+                  <p class="tarjeta__tech">JavaScript · Vite · Web Audio</p>
+                  <div class="tarjeta__acciones">
+                    <a class="tarjeta__enlace" href="https://github.com/VJuanEstevez/6_FindThatTune" target="_blank"
+                      rel="noreferrer">
+                      <svg class="icono">
+                        <use href="#i-github"></use>
+                      </svg>
+                      Ver código
+                    </a>
+                    <a class="tarjeta__enlace" href="https://vjuanestevez.github.io/6_FindThatTune/" target="_blank"
+                      rel="noreferrer">
+                      <svg class="icono">
+                        <use href="#i-flecha-diag"></use>
+                      </svg>
+                      Demo
+                    </a>
+                    <button class="tarjeta__enlace tarjeta__caso" type="button">
+                      Caso de estudio
+                    </button>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </section>
+
+          <section id="contacto" class="cara cara--4 cara--media" tabindex="-1">
+            <div class="cara__cuerpo">
+              <h2 class="etiqueta titulo">Contacto</h2>
+              <p class="lead">
+                ¿Buscas un desarrollador web para tu equipo o proyecto? Escríbeme y te respondo en
+                menos de 24 horas
+              </p>
+              <p>
+                <a class="boton boton--solido" href="mailto:juanantonio.estevez@gmail.com">
+                  <svg class="icono">
+                    <use href="#i-sobre"></use>
+                  </svg>
+                  Enviar mensaje
+                </a>
+              </p>
+              <ul class="enlaces">
+                <li>
+                  <a href="https://github.com/VJuanEstevez" target="_blank" rel="noreferrer">
+                    <svg class="icono">
+                      <use href="#i-github"></use>
+                    </svg>
+                    GitHub
+                  </a>
+                </li>
+                <li>
+                  <a href="https://www.linkedin.com/in/juanestevez" target="_blank" rel="noreferrer">
+                    <svg class="icono">
+                      <use href="#i-linkedin"></use>
+                    </svg>
+                    LinkedIn
+                  </a>
+                </li>
+                <li>
+                  <a href="mailto:juanantonio.estevez@gmail.com">
+                    <svg class="icono">
+                      <use href="#i-sobre"></use>
+                    </svg>
+                    Email
+                  </a>
+                </li>
+              </ul>
+            </div>
+            <figure class="cara__media">
+              <img src="https://picsum.photos/seed/contacto/900/1400"
+                alt="Silla vacía frente a un escritorio, invitando a la conversación" width="900" height="1400" />
+            </figure>
+          </section>
         </div>
-        <div class="marcador"></div>
-        <div class="marcador"></div>
-        <div class="marcador"></div>
-        <div class="marcador"></div>
       </div>
-    </main>
+      <div class="marcador"></div>
+      <div class="marcador"></div>
+      <div class="marcador"></div>
+      <div class="marcador"></div>
+    </div>
+  </main>
 
-    <footer class="pie">
-      <p>© 2026 Juan Estevez</p>
-    </footer>
+  <footer class="pie">
+    <p>© 2026 Juan Estevez</p>
+  </footer>
 
-    <dialog id="caso-estudio" class="caso" aria-labelledby="caso-titulo">
-      <button class="caso__cerrar" type="button" aria-label="Cerrar">✕</button>
-      <div class="caso__contenido"></div>
-    </dialog>
+  <dialog id="caso-estudio" class="caso" aria-labelledby="caso-titulo">
+    <button class="caso__cerrar" type="button" aria-label="Cerrar">✕</button>
+    <div class="caso__contenido"></div>
+  </dialog>
 
-    <script type="module" src="./main.js"></script>
-  </body>
+  <script type="module" src="./main.js"></script>
+</body>
+
 </html>

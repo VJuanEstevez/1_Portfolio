@@ -12,7 +12,6 @@
   --borde: #2c2c40;
   --tinta: #f4f4fa;
   --tinta-suave: #b8b8cc;
-
   --acento-1: #c4b5fd; /* Inicio    */
   --acento-2: #67e8f9; /* Sobre Mí  */
   --acento-3: #fcd34d; /* Proyectos */
@@ -21,7 +20,6 @@
   /* --- Tipografía --- */
   --fuente-titulo: "Space Grotesk", system-ui, "Segoe UI", sans-serif;
   --fuente-texto: "Inter", system-ui, "Segoe UI", sans-serif;
-
   --texto-xs: 0.5rem;
   --texto-sm: 0.6rem;
   --texto-base: 0.75rem;
@@ -62,7 +60,7 @@
 
 html {
   scroll-behavior: smooth;
-  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 body {
@@ -76,6 +74,7 @@ body {
     radial-gradient(70rem 45rem at 12% -10%, rgb(124 58 237 / 16%), transparent 65%),
     radial-gradient(60rem 40rem at 95% 110%, rgb(8 145 178 / 14%), transparent 65%);
   background-attachment: fixed;
+
   /* Recorta el sangrado horizontal de la caja 3D sin crear scroll
      (overflow-x: clip no rompe position: sticky) */
   overflow-x: clip;

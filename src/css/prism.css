@@ -30,7 +30,9 @@
 
 .cara {
   position: relative;
+
   --angulo-brillo: 0deg;
+
   display: flex;
   flex-direction: column;
   gap: var(--esp-4);
@@ -76,10 +78,10 @@
       color-mix(in oklab, var(--acento) 85%, white) 355deg,
       transparent 360deg
     );
-    -webkit-mask:
+    mask:
       linear-gradient(#000 0 0) content-box,
       linear-gradient(#000 0 0);
-    -webkit-mask-composite: xor;
+    mask-composite: xor;
     mask:
       linear-gradient(#000 0 0) content-box,
       linear-gradient(#000 0 0);
@@ -101,11 +103,13 @@
 
 .cara--1 {
   --acento: var(--acento-1);
+
   padding: clamp(var(--esp-3), 2.5vw, var(--esp-5));
 }
 
 .cara--2 {
   --acento: var(--acento-2);
+
   padding: clamp(var(--esp-3), 2.5vw, var(--esp-5));
 }
 
@@ -184,6 +188,7 @@
     margin: 0;
     backface-visibility: hidden;
     transition: box-shadow var(--dur) var(--suave);
+
     /* SIN overflow en la propia cara: un overflow distinto de visible la
        aplana dentro del prisma 3D y Chrome deja de hit-testear su contenido
        (nada dentro de la cara sería clicable). El scroll, si el contenido no
@@ -272,6 +277,7 @@ html.js {
 
 .cara--media {
   --media-ancho: 30%;
+
   display: grid;
   grid-template-columns: 1fr var(--media-ancho);
   gap: clamp(var(--esp-3), 2.5vw, var(--esp-5));
@@ -529,6 +535,7 @@ html.js {
   display: flex;
   grid-template-columns: none;
   overflow-x: auto;
+
   /* Nunca se comprime: con overflow != visible su altura mínima es 0 en el
      flex column de la cara y las cards se recortarían por abajo. */
   flex: none;
